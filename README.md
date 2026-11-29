@@ -16,9 +16,7 @@
 ## Features
 - Rectangular and square plates, with exact dimensions from the standard
 - Region name for every region code, including 3-digit heavy machinery codes (100, 110, 185)
-- Options for dashes and the RFID chip frame
-- Light and dark mode
-- Export as a high-resolution PNG (4 px per mm)
+
 
 ## Screenshots
 
